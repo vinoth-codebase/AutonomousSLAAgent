@@ -1,0 +1,21 @@
+# Virtual Environment
+.venv/
+venv/
+ENV/
+
+# Environment Variables
+.env
+
+# Python Bytecode & Cache
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# macOS System Files
+.DS_Store
+
+# Generated Runtime Artifacts (keep directory structure)
+data/alerts_outbox/*.html
+data/exports/*.xlsx
+data/exports/*.csv
