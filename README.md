@@ -1,4 +1,4 @@
-# AutonomousSLAAgent — Deliverable & SLA Governance Engine
+# AutonomousSLAAgent: Deliverable & SLA Governance Engine
 
 An enterprise consulting and research governance web application powered by a stateful **LangGraph** multi-step tool-calling orchestrator and **Google Gemini (`gemini-2.5-flash`)**, backed by a normalized **SQLite** operational warehouse and an institutional **Streamlit** executive workbench.
 
